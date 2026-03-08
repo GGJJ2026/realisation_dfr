@@ -1,0 +1,28 @@
+[2026-02-26 06:10:50] SYSTEM: Démarrage du service DFR
+[2026-02-26 06:15:23] WATCHER: Modification détectée: projet.txt
+[2026-02-26 06:16:19] RECEPTION: Fichier reçu: projet.txt
+[2026-02-26 06:17:46] WATCHER: Modification détectée: .test2.text.swp
+[2026-02-26 06:17:46] WATCHER: Modification détectée: .test2.text.swx
+[2026-02-26 06:17:47] WATCHER: Suppression détectée: .test2.text.swx
+[2026-02-26 06:17:47] WATCHER: Suppression détectée: .test2.text.swp
+[2026-02-26 06:17:47] WATCHER: Modification détectée: .test2.text.swp
+[2026-02-26 06:17:47] RECEPTION: Suppression de .test2.text.swx
+[2026-02-26 06:17:47] RECEPTION: Suppression de .test2.text.swp
+[2026-02-26 06:17:47] WATCHER: Modification détectée: .test2.text.swp
+[2026-02-26 06:17:47] WATCHER: Suppression détectée: .test2.text.swp
+[2026-02-26 06:17:47] RECEPTION: Suppression de .test2.text.swp
+[2026-02-26 06:17:49] WATCHER: Modification détectée: .test2.text.swp
+[2026-02-26 06:18:12] WATCHER: Modification détectée: .test2.text.swp
+[2026-02-26 06:18:13] WATCHER: Modification détectée: test2.text
+[2026-02-26 06:18:13] WATCHER: Modification détectée: test2.text
+[2026-02-26 06:18:13] WATCHER: Modification détectée: .test2.text.swp
+[2026-02-26 06:22:52] WATCHER: Suppression détectée: test2.text
+[2026-02-26 06:22:52] RECEPTION: Suppression de test2.text
+[2026-02-26 07:58:07] WATCHER: Modification détectée: test1.txt
+[2026-02-26 09:02:27] WATCHER: Modification détectée: test2.txt
+[2026-02-28 01:43:59] SYSTEM: Démarrage du service DFR
+[2026-02-28 01:48:41] WATCHER: Modification détectée: test3.txt
+[2026-02-28 01:51:24] RECEPTION: Fichier reçu: text5.txt
+[2026-02-28 16:47:14] RECEPTION: Fichier reçu: test6.txt
+[2026-02-28 16:48:42] WATCHER: Suppression détectée: test1.txt
+[2026-02-28 16:48:42] RECEPTION: Suppression de test1.txt
